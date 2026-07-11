@@ -1,0 +1,275 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3762a1;
+    margin: 0;
+    padding: 40px;
+}
+
+#signupform {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: #dfd7d7;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(156, 120, 120, 0.08);
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #496485;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.password-checklist {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 0;
+    color: #2d3748;
+    font-size: 13px;
+}
+
+.check-item {
+    margin-bottom: 6px;
+    padding-left: 18px;
+    position: relative;
+}
+
+.check-item::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #d53f8c;
+}
+
+.check-item.passed::before {
+    content: '✓';
+    color: #38a169;
+}
+
+.check-item.passed {
+    color: #2f855a;
+}
+
+.password-field {
+    position: relative;
+}
+
+.password-field input {
+    padding-right: 90px;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #1a202c;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.toggle-password:hover {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e24ac1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #3a78cc;
+}
+
+body.dark-theme {
+    background-color: #17202a;
+    color: #e2e8f0;
+}
+
+body.dark-theme #signupform,
+body.dark-theme .submission-container,
+body.dark-theme .settings-container {
+    background-color: #1f2937;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme input,
+body.dark-theme select {
+    background-color: #111827;
+    color: #e2e8f0;
+    border-color: #4b5563;
+}
+
+body.dark-theme button,
+body.dark-theme .secondary-button {
+    background-color: #2563eb;
+}
+
+body.dark-theme button:hover,
+body.dark-theme .secondary-button:hover {
+    background-color: #1d4ed8;
+}
+
+.strength-meter {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 20px;
+}
+
+.strength-very-weak {
+    color: #d53f8c;
+}
+
+.strength-weak {
+    color: #ed8936;
+}
+
+.strength-fair {
+    color: #d69e2e;
+}
+
+.strength-good {
+    color: #38a169;
+}
+
+.strength-strong {
+    color: #2b6cb0;
+}
+
+.page-link {
+    margin-top: 12px;
+    text-align: center;
+}
+
+.page-link a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.secondary-button {
+    width: auto;
+    padding: 10px 18px;
+    background-color: #475569;
+    margin-top: 20px;
+}
+
+.submission-container {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: #dfd7d7;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(156, 120, 120, 0.08);
+}
+
+.submission-list {
+    margin-top: 20px;
+}
+
+.submission-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 720px) {
+    body {
+        padding: 20px;
+    }
+
+    #signupform,
+    .submission-container {
+        padding: 20px;
+        margin: 0 auto;
+        width: 100%;
+        max-width: 100%;
+        box-shadow: none;
+    }
+
+    .password-field input {
+        padding-right: 80px;
+    }
+
+    .toggle-password {
+        right: 6px;
+        padding: 6px 8px;
+    }
+
+    .password-checklist {
+        font-size: 12px;
+    }
+
+    button,
+    .secondary-button {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 14px;
+    }
+
+    input,
+    button,
+    .secondary-button {
+        font-size: 15px;
+    }
+
+    .password-field input {
+        padding-right: 72px;
+    }
+
+    .page-link {
+        margin-top: 10px;
+    }
+}
+
+.error-message {
+    display: block;
+    color: #c53030;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+.success-message {
+    display: none;
+    color: #2f855a;
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+.success-message.error {
+    display: block;
+    color: #c53030;
+}
+
+.success-message.success {
+    display: block;
+    color: #2f855a;
+}

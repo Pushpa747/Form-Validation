@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="settings-container">
+        <h1>Settings</h1>
+        <p class="page-link"><a href="index.html">← Back to sign up</a> | <a href="submissions.html">View saved submissions</a></p>
+
+        <form id="settingsForm">
+            <div class="field">
+                <label for="themeSelect">Theme</label>
+                <select id="themeSelect" name="theme">
+                    <option value="light">Light</option>
+                    <option value="dark">Dark</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="notifications">Notifications</label>
+                <select id="notifications" name="notifications">
+                    <option value="enabled">Enabled</option>
+                    <option value="disabled">Disabled</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="preferredLanguage">Preferred Language</label>
+                <select id="preferredLanguage" name="preferredLanguage">
+                    <option value="en">English</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                </select>
+            </div>
+
+            <button type="submit">Save Settings</button>
+            <p id="settingsMessage" class="success-message" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+
+    <script src="theme.js"></script>
+    <script src="settings.js"></script>
+</body>
+</html>
